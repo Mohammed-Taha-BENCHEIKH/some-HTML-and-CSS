@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Exercice 3</title>
+    <style>
+      
+        input:focus,
+        textarea:focus {
+            border: 2px solid blue;
+        }
+
+       
+        input:required:invalid,
+        textarea:required:invalid {
+            border: 2px solid red;
+        }
+
+        
+        label:hover {
+            color: #555;
+           
+        }
+
+        input:disabled,
+        textarea:disabled {
+            border: none;
+        }
+
+       
+        form {
+            max-width: 400px;
+            margin: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 10px 15px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="#" method="post">
+        <label for="prenom">Prénom :</label>
+        <input type="text" id="prenom" name="prenom" required>
+        <label for="email">E-mail :</label>
+        <input type="email" id="email" name="email" required>
+        <label for="message">Message (facultatif) :</label>
+        <textarea id="message" name="message"></textarea>
+        <button type="submit">Envoyer</button>
+    </form>
+</body>
+
+</html>

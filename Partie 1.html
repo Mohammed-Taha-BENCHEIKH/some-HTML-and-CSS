@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercices CSS</title>
+    <style>
+        
+        #conteneur p {
+            color: blue;
+            font-weight: bold;
+        }
+
+       
+        .articles > a {
+            color: orange;
+            text-decoration: underline;
+        }
+
+        .special + article {
+            background-color: lightgreen;
+        }
+
+        
+        .articles ~ p {
+            text-decoration: underline;
+        }
+
+        p:nth-of-type(2) {
+            border: 1px dashed blue;
+        }
+    </style>
+</head>
+<body>
+    <div id="conteneur"> 
+        <header> 
+            <h1>Titre Principal</h1> 
+            <p>Un sous-titre.</p> 
+        </header> 
+        <section class="articles"> 
+            <h2>Section Articles</h2> 
+            <article class="special"> 
+                <p>Paragraphe 1.</p> 
+                <p>Paragraphe 2.</p> 
+                <span>Note</span> 
+            </article> 
+            <article> 
+                <p>Paragraphe 3. </p> 
+                <p class="dernier">Paragraphe final. </p> 
+            </article> 
+            <a href="#">Lien Externe</a> 
+           <p>Paragraphe intérieur à la section. </p> 
+        </section> 
+        <section class="publicite"> 
+            <p>Texte publicitaire. </p> 
+        </section> 
+        <p>Paragraphe extérieur à la section.</p> 
+    <p>Deuxième Paragraphe extérieur à la section. </p> 
+    </div>
+</body>
+</html>
